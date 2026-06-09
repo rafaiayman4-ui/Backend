@@ -1,0 +1,17 @@
+export const ROLES = {
+  CLIENT: 'CLIENT',
+  BARBER: 'BARBER',
+  ADMIN: 'ADMIN',
+};
+
+export const APPOINTMENT_STATUS = {
+  UPCOMING: 'UPCOMING',
+  COMPLETED: 'COMPLETED',
+  CANCELLED: 'CANCELLED',
+};
+
+export const SHOP_STATUS = {
+  PENDING: 'PENDING',
+  ACTIVE: 'ACTIVE',
+  REJECTED: 'REJECTED',
+};
